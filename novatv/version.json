@@ -1,8 +1,8 @@
 {
-    "versionCode":  12,
-    "versionName":  "2.1",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/novatv-v2.1/novatv_2.1.apk",
-    "sha256":  "e4fda4aa8bcbe235774b76d9f87a4da81a0dd59be1d3065cfd33b7d495193628",
-    "sizeBytes":  224535,
-    "notes":  "Chữ trên màn hình chính nét thanh hơn, đồng hồ gọn hơn; logo kênh tự nạp lại khi THTV cập nhật."
+    "versionCode":  13,
+    "versionName":  "2.2",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/novatv-v2.2/novatv_2.2.apk",
+    "sha256":  "daf45caaa56105955cbb89a812393eb99ab79bfb67d53bb16fccded87249b2e0",
+    "sizeBytes":  225523,
+    "notes":  "Bảng chọn kênh mở nhanh hơn."
 }
