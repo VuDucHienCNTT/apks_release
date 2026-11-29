@@ -1,8 +1,8 @@
 {
-    "versionCode":  20,
-    "versionName":  "2.9",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v2.9/thtv_2.9.apk",
-    "sha256":  "53424bf8ff70a560da171171ad12789c7705187b995e67810407e5a2def907d3",
-    "sizeBytes":  6235075,
-    "notes":  "TV: bảng chọn kênh hết rung khi chuyển kênh; mỗi hàng 6 ô thẳng hàng với tên nhóm, bố cục gọn hơn."
+    "versionCode":  21,
+    "versionName":  "3.0",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.0/thtv_3.0.apk",
+    "sha256":  "61aa2197abce9aed99ad4189a6aed1a3b165f497f422b30b2f2dffcc55b7e69f",
+    "sizeBytes":  6235055,
+    "notes":  "Máy tính bảng: xem chất lượng cao như trên TV, hình nét hơn. Điện thoại và TV giữ nguyên."
 }
