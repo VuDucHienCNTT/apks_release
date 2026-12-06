@@ -1,8 +1,8 @@
 {
-    "versionCode":  24,
-    "versionName":  "3.3",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.3/thtv_3.3.apk",
-    "sha256":  "f30f277ed33980a46899f853fdf910041fdb0abe62a039704058fcb0c174fd79",
-    "sizeBytes":  6251870,
-    "notes":  "Tên và logo kênh góc trái không còn tự hiện khi đang tải hoặc đổi kênh (tránh che logo kênh), chỉ hiện khi chạm màn hình."
+    "versionCode":  25,
+    "versionName":  "3.4",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.4/thtv_3.4.apk",
+    "sha256":  "186ae2d96eec9f0faee7ce7ce71ebf535ca99df80d5c7656e9a664c04828d4d7",
+    "sizeBytes":  6251872,
+    "notes":  "Hiện tên/logo kênh lúc đang tải, tải xong tự ẩn"
 }
