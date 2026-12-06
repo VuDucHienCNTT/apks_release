@@ -1,8 +1,8 @@
 {
-    "versionCode":  23,
-    "versionName":  "3.2",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.2/thtv_3.2.apk",
-    "sha256":  "aff5afff1b916b3a558f99be8b2a31ac28423c91faa8b21b6ed48e4b128ee879",
-    "sizeBytes":  6251871,
-    "notes":  "Trang chủ và bảng chọn kênh nhẹ hơn cho TV Box yếu."
+    "versionCode":  24,
+    "versionName":  "3.3",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.3/thtv_3.3.apk",
+    "sha256":  "f30f277ed33980a46899f853fdf910041fdb0abe62a039704058fcb0c174fd79",
+    "sizeBytes":  6251870,
+    "notes":  "Tên và logo kênh góc trái không còn tự hiện khi đang tải hoặc đổi kênh (tránh che logo kênh), chỉ hiện khi chạm màn hình."
 }
