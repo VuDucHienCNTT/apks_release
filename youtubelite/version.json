@@ -1,8 +1,8 @@
 {
-    "versionCode":  10300,
-    "versionName":  "1.3.0",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/youtubelite-v1.3.0/youtubelite_1.3.0.apk",
-    "sha256":  "7fb9a69eac93e591a7caeafad0bb83d5334910ec615950aa7ac0dc7841bd5f10",
-    "sizeBytes":  3592410,
-    "notes":  "Thêm tự cập nhật: từ nay không cần cắm USB để cài bản mới."
+    "versionCode":  10400,
+    "versionName":  "1.4.0",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/youtubelite-v1.4.0/youtubelite_1.4.0.apk",
+    "sha256":  "ef4e87f2424fa7c2a2c4299f5c81d93843b0d8b60169fedf83ca9adcaa4b628e",
+    "sizeBytes":  3613214,
+    "notes":  "Giao diện mới theo YouTube TV: menu bên trái, bàn phím tìm kiếm trên màn hình, trình phát mới."
 }
