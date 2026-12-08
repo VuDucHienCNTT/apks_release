@@ -1,8 +1,8 @@
 {
-    "versionCode":  13,
-    "versionName":  "2.2",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/novatv-v2.2/novatv_2.2.apk",
-    "sha256":  "daf45caaa56105955cbb89a812393eb99ab79bfb67d53bb16fccded87249b2e0",
-    "sizeBytes":  225523,
-    "notes":  "Bảng chọn kênh mở nhanh hơn."
+    "versionCode":  14,
+    "versionName":  "2.3",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/novatv-v2.3/novatv_2.3.apk",
+    "sha256":  "13eb3f4ef1fce64fbf033e2247d6f41ac5c9c38444e9fd95a78335a35941a08d",
+    "sizeBytes":  226211,
+    "notes":  "Menu: chọn 5 hoặc 6 ô mỗi hàng cho hàng kênh và hàng app."
 }
