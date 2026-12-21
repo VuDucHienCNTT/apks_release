@@ -1,8 +1,8 @@
 {
-    "versionCode":  25,
-    "versionName":  "3.4",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.4/thtv_3.4.apk",
-    "sha256":  "186ae2d96eec9f0faee7ce7ce71ebf535ca99df80d5c7656e9a664c04828d4d7",
-    "sizeBytes":  6251872,
-    "notes":  "Hiện tên/logo kênh lúc đang tải, tải xong tự ẩn"
+    "versionCode":  26,
+    "versionName":  "3.5",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.5/thtv_3.5.apk",
+    "sha256":  "e2e157f9c41ba49c1a196f99d5c4d09d8e4258b51dd745ad182496174c333869",
+    "sizeBytes":  6257530,
+    "notes":  "Thêm 98 kênh mới"
 }
