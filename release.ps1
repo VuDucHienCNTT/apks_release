@@ -45,7 +45,7 @@ $Apps = [ordered]@{
     "bongdatv"    = @{ Project = "BongDaTV";    Package = "com.example.bongdacom.multi"; Name = "Bong da TV" }
     "youtubelite" = @{ Project = "YoutubeLite"; Package = "com.example.youtubelite";     Name = "YouTube Lite" }
     "castly"      = @{ Project = "Castly";      Package = "dev.castly.receiver";         Name = "Castly" }
-    "homao"       = @{ Project = "HomeAo";      Package = "com.lite.assistivetouch";    Name = "HomeAo"; Sign = $true; Keystore = "homeao.keystore"; KeyAlias = "homeao" }
+    "homeao"      = @{ Project = "HomeAo";      Package = "com.lite.assistivetouch";    Name = "HomeAo"; Sign = $true; Keystore = "homeao.keystore"; KeyAlias = "homeao" }
 }
 
 function Fail($msg) { Write-Host "LOI: $msg" -ForegroundColor Red; exit 1 }
@@ -67,6 +67,7 @@ if ($List -or -not $App) {
     exit 0
 }
 
+if ($App -eq "homao") { $App = "homeao" }
 $cfg = $Apps[$App]
 if (-not $cfg) { Fail "Khong biet app '$App'. Chon mot trong: $($Apps.Keys -join ', ')" }
 $projectDir = Join-Path $Projects $cfg.Project
@@ -120,8 +121,8 @@ if ($needSign) {
     if (-not $pass) { $pass = "android" }
     $keystore = Join-Path $projectDir $cfg.Keystore
     if (-not (Test-Path $keystore)) { Fail "Khong thay $keystore" }
-    $aligned = Join-Path $apk.DirectoryName "homao_${versionName}_aligned.apk"
-    $signed = Join-Path $apk.DirectoryName "homao_${versionName}.apk"
+    $aligned = Join-Path $apk.DirectoryName "${App}_${versionName}_aligned.apk"
+    $signed = Join-Path $apk.DirectoryName "${App}_${versionName}.apk"
     Write-Host "== Ky HomeAo $versionName bang $($cfg.Keystore)..." -ForegroundColor Cyan
     & $zipalign -f -p 4 $apk.FullName $aligned
     if ($LASTEXITCODE -ne 0) { Fail "zipalign that bai" }
