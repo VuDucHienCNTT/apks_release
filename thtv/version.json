@@ -1,8 +1,8 @@
 {
-    "versionCode":  27,
-    "versionName":  "3.6",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.6/thtv_3.6.apk",
-    "sha256":  "0a140e1b87fbf5cda9be7cb34b79eccf6e98529a4da89f17e5b3af7e4a1dbbbd",
-    "sizeBytes":  6257653,
-    "notes":  "Chia kênh thành nhóm Quốc tế, Thể thao, Phim, Thiếu nhi, Giải trí, Radio; gộp 3 kênh trùng (Bắc Ninh, Phú Thọ, Lâm Đồng 2)"
+    "versionCode":  28,
+    "versionName":  "3.7",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.7/thtv_3.7.apk",
+    "sha256":  "1622ffba01a41cd237a2dd3db04e6c2b28002d36cf254a957f9a28d0dba7cd65",
+    "sizeBytes":  9661063,
+    "notes":  "Thêm logo cho 92 kênh mới; bỏ 2 nguồn TV1 trên cloudfront"
 }
