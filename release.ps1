@@ -25,7 +25,8 @@ param(
     [switch] $NoBuild,
     [switch] $List,
     # Chỉ kiểm tra và in ra version.json, không upload / commit / push gì cả.
-    [switch] $DryRun
+    [switch] $DryRun,
+    [string] $StorePass = ""
 )
 
 $ErrorActionPreference = "Stop"
@@ -44,6 +45,7 @@ $Apps = [ordered]@{
     "bongdatv"    = @{ Project = "BongDaTV";    Package = "com.example.bongdacom.multi"; Name = "Bong da TV" }
     "youtubelite" = @{ Project = "YoutubeLite"; Package = "com.example.youtubelite";     Name = "YouTube Lite" }
     "castly"      = @{ Project = "Castly";      Package = "dev.castly.receiver";         Name = "Castly" }
+    "homao"       = @{ Project = "HomeAo";      Package = "com.lite.assistivetouch";    Name = "HomeAo"; Sign = $true; Keystore = "homeao.keystore"; KeyAlias = "homeao" }
 }
 
 function Fail($msg) { Write-Host "LOI: $msg" -ForegroundColor Red; exit 1 }
@@ -76,6 +78,13 @@ $buildTools = Get-ChildItem (Join-Path $sdk "build-tools") -Directory | Sort-Obj
 if (-not $buildTools) { Fail "Khong tim thay Android SDK build-tools trong $sdk" }
 $aapt2 = Join-Path $buildTools.FullName "aapt2.exe"
 $apksigner = Join-Path $buildTools.FullName "apksigner.bat"
+$zipalign = Join-Path $buildTools.FullName "zipalign.exe"
+$apksignerJar = Join-Path $buildTools.FullName "lib\apksigner.jar"
+if (-not $env:JAVA_HOME -and -not (Get-Command java -ErrorAction SilentlyContinue)) {
+    $jbr = "C:\Program Files\Android\Android Studio\jbr"
+    if (Test-Path $jbr) { $env:JAVA_HOME = $jbr }
+}
+$java = if ($env:JAVA_HOME) { Join-Path $env:JAVA_HOME "bin\java.exe" } else { "java" }
 
 if (-not $DryRun) {
     if (-not (Get-Command gh -ErrorAction SilentlyContinue)) {
@@ -93,8 +102,9 @@ if (-not $NoBuild) {
     } finally { Pop-Location }
 }
 
+$needSign = [bool]$cfg.Sign
 $apk = Get-ChildItem (Join-Path $projectDir "app\build\outputs\apk\release") -Filter *.apk -ErrorAction SilentlyContinue |
-    Where-Object { $_.Name -notmatch "unsigned" } | Sort-Object LastWriteTime | Select-Object -Last 1
+    Where-Object { if ($needSign) { $_.Name -match "unsigned" } else { $_.Name -notmatch "unsigned" } } | Sort-Object LastWriteTime | Select-Object -Last 1
 if (-not $apk) { Fail "Khong thay APK release da ky trong $projectDir\app\build\outputs\apk\release" }
 Write-Host "APK: $($apk.FullName)"
 
@@ -104,11 +114,30 @@ if ($badging -notmatch "name='([^']+)' versionCode='(\d+)' versionName='([^']*)'
 $package = $Matches[1]; $versionCode = [long]$Matches[2]; $versionName = $Matches[3]
 if ($package -ne $cfg.Package) { Fail "APK la package $package, khong phai $($cfg.Package)" }
 
-$signer = (& $apksigner verify --print-certs $apk.FullName | Select-String "certificate SHA-256 digest" | Select-Object -First 1)
-if (-not $signer) { Fail "APK chua ky hoac chu ky hong" }
-$signer = ($signer.ToString() -split ":\s*")[-1].Trim().ToLower()
-if ($signer -ne $ExpectedSigner) {
-    Fail "APK ky bang khoa khac ($signer). Box se KHONG cai de duoc. Kiem tra RELEASE_* trong ~/.gradle/gradle.properties."
+if ($needSign) {
+    $pass = $StorePass
+    if (-not $pass) { $pass = $env:HOMEAO_STORE_PASS }
+    if (-not $pass) { $pass = "android" }
+    $keystore = Join-Path $projectDir $cfg.Keystore
+    if (-not (Test-Path $keystore)) { Fail "Khong thay $keystore" }
+    $aligned = Join-Path $apk.DirectoryName "homao_${versionName}_aligned.apk"
+    $signed = Join-Path $apk.DirectoryName "homao_${versionName}.apk"
+    Write-Host "== Ky HomeAo $versionName bang $($cfg.Keystore)..." -ForegroundColor Cyan
+    & $zipalign -f -p 4 $apk.FullName $aligned
+    if ($LASTEXITCODE -ne 0) { Fail "zipalign that bai" }
+    & $java -jar $apksignerJar sign --ks $keystore --ks-key-alias $cfg.KeyAlias --ks-pass "pass:$pass" --key-pass "pass:$pass" --out $signed $aligned
+    if ($LASTEXITCODE -ne 0) { Fail "apksigner that bai" }
+    Remove-Item $aligned -Force -ErrorAction SilentlyContinue
+    & $java -jar $apksignerJar verify $signed
+    if ($LASTEXITCODE -ne 0) { Fail "Ky/verify that bai" }
+    $apk = Get-Item $signed
+} else {
+    $signer = (& $apksigner verify --print-certs $apk.FullName | Select-String "certificate SHA-256 digest" | Select-Object -First 1)
+    if (-not $signer) { Fail "APK chua ky hoac chu ky hong" }
+    $signer = ($signer.ToString() -split ":\s*")[-1].Trim().ToLower()
+    if ($signer -ne $ExpectedSigner) {
+        Fail "APK ky bang khoa khac ($signer). Box se KHONG cai de duoc. Kiem tra RELEASE_* trong ~/.gradle/gradle.properties."
+    }
 }
 
 $current = Read-VersionJson $App
