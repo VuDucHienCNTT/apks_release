@@ -1,8 +1,8 @@
 {
-    "versionCode":  28,
-    "versionName":  "3.7",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.7/thtv_3.7.apk",
-    "sha256":  "1622ffba01a41cd237a2dd3db04e6c2b28002d36cf254a957f9a28d0dba7cd65",
-    "sizeBytes":  9661063,
-    "notes":  "Thêm logo cho 92 kênh mới; bỏ 2 nguồn TV1 trên cloudfront"
+    "versionCode":  29,
+    "versionName":  "3.8",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.8/thtv_3.8.apk",
+    "sha256":  "eca5e03a7472be24030a5c98eb0411075b8d43d968fa4700a2b52c9bc8d9c122",
+    "sizeBytes":  9644689,
+    "notes":  "Tự ẩn kênh hỏng nguồn: kênh lỗi 2 vòng nguồn trong một lần mở sẽ tự biến mất khỏi danh sách"
 }
