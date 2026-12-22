@@ -46,6 +46,7 @@ $Apps = [ordered]@{
     "youtubelite" = @{ Project = "YoutubeLite"; Package = "com.example.youtubelite";     Name = "YouTube Lite" }
     "castly"      = @{ Project = "Castly";      Package = "dev.castly.receiver";         Name = "Castly" }
     "homeao"      = @{ Project = "HomeAo";      Package = "com.lite.assistivetouch";    Name = "HomeAo"; Sign = $true; Keystore = "homeao.keystore"; KeyAlias = "homeao" }
+    "personalhub" = @{ Project = "PersonalHub"; Package = "com.personalhub";             Name = "Personal Hub"; Signer = "9eeb03d0ad7929042ae5d9af2d9e99b728828203658a257974a600dc93666054" }
 }
 
 function Fail($msg) { Write-Host "LOI: $msg" -ForegroundColor Red; exit 1 }
@@ -136,7 +137,8 @@ if ($needSign) {
     $signer = (& $apksigner verify --print-certs $apk.FullName | Select-String "certificate SHA-256 digest" | Select-Object -First 1)
     if (-not $signer) { Fail "APK chua ky hoac chu ky hong" }
     $signer = ($signer.ToString() -split ":\s*")[-1].Trim().ToLower()
-    if ($signer -ne $ExpectedSigner) {
+    $expectedSigner = if ($cfg.Signer) { $cfg.Signer } else { $ExpectedSigner }
+    if ($signer -ne $expectedSigner) {
         Fail "APK ky bang khoa khac ($signer). Box se KHONG cai de duoc. Kiem tra RELEASE_* trong ~/.gradle/gradle.properties."
     }
 }
