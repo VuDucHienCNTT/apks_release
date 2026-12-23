@@ -1,8 +1,8 @@
 {
-    "versionCode":  5,
-    "versionName":  "1.4",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/homeao-v1.4/homeao_1.4.apk",
-    "sha256":  "78000b3ef2329f2055a6a2b64e676a84cf6e728942453626d52b5882f6432af5",
-    "sizeBytes":  54955,
-    "notes":  "Tối ưu luồng cập nhật"
+    "versionCode":  10,
+    "versionName":  "1.10",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/homeao-v1.10/homeao_1.10.apk",
+    "sha256":  "97f2b85b0c56e6c1b59d38d0559762a47521beed6029da549e7c1f50f443a536",
+    "sizeBytes":  51027,
+    "notes":  "Home Ao 1.10: icon mới, popup gọn, sửa overlay"
 }
