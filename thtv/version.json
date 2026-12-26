@@ -1,8 +1,8 @@
 {
-    "versionCode":  31,
-    "versionName":  "3.10",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.10/thtv_3.10.apk",
-    "sha256":  "dfa4b59ff151e14e83b71a7dd592b000f5f52f81a9c79dbd9d64479f574c8e14",
-    "sizeBytes":  9663530,
-    "notes":  "Trang chủ TV: thông tin kênh gọn hơn, nút Tìm kiếm giọng nói mới. Bấm giữ nút micro 3 giây để kiểm tra cập nhật."
+    "versionCode":  32,
+    "versionName":  "3.11",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.11/thtv_3.11.apk",
+    "sha256":  "505c6a3d16db9eeeca2a0ba464ed172fbd669a0b453f4325d461a797125242e9",
+    "sizeBytes":  9663061,
+    "notes":  "Trang chủ TV gọn hơn, nút Tìm kiếm giọng nói mới, tạm tắt nhóm SCTV và VTVcab. Bấm giữ nút micro 3 giây để kiểm tra cập nhật."
 }
