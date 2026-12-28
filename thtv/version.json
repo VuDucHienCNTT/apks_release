@@ -1,8 +1,8 @@
 {
-    "versionCode":  33,
-    "versionName":  "3.12",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.12/thtv_3.12.apk",
-    "sha256":  "0180f76945b7663c352c38277048f9a978e59c570e619b8b329e325a407790a9",
-    "sizeBytes":  9665001,
-    "notes":  "Ban moi nhat: hai nguon M3U, header HTTP theo tung nguon, giao dien trang chu TV gon hon, tam tat nhom SCTV va VTVcab. Bam giu nut micro 3 giay de kiem tra cap nhat."
+    "versionCode":  34,
+    "versionName":  "3.13",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.13/thtv_3.13.apk",
+    "sha256":  "a888ff8e5ca28c90fbb783746ada947178e2083ce5dca143840df6be34659009",
+    "sizeBytes":  9664993,
+    "notes":  "Ban 3.13: tat kenh Sony Sports2 va Setanta Sports."
 }
