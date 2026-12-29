@@ -1,8 +1,8 @@
 {
-    "versionCode":  34,
-    "versionName":  "3.13",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.13/thtv_3.13.apk",
-    "sha256":  "a888ff8e5ca28c90fbb783746ada947178e2083ce5dca143840df6be34659009",
-    "sizeBytes":  9664993,
-    "notes":  "Ban 3.13: tat kenh Sony Sports2 va Setanta Sports."
+    "versionCode":  35,
+    "versionName":  "3.14",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.14/thtv_3.14.apk",
+    "sha256":  "08ab20bb9d58012ac4e87e22c7f46dc27c3cb162a36b52c7ca4ca1cee7de5967",
+    "sizeBytes":  9674987,
+    "notes":  "Ban 3.14: loc bo kenh va link phat loi trong channels.json, app gon nhe hon."
 }
