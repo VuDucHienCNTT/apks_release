@@ -1,8 +1,8 @@
 {
-    "versionCode":  39,
-    "versionName":  "3.18",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.18/thtv_3.18.apk",
-    "sha256":  "f67007bc830c256c20216e4b3970cbeef64337f2993c6ecbcf595c97283fe421",
-    "sizeBytes":  9672918,
-    "notes":  "Xoa han nhom kenh HTVC"
+    "versionCode":  40,
+    "versionName":  "3.19",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.19/thtv_3.19.apk",
+    "sha256":  "64d0ebdcd8f1e9f915d71e6b39f467c0a41361ef890b1d172571558cbb62271b",
+    "sizeBytes":  9674648,
+    "notes":  "Khoi phuc nguon locket.top, go blocklist host"
 }
