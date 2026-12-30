@@ -1,8 +1,8 @@
 {
-    "versionCode":  37,
-    "versionName":  "3.16",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.16/thtv_3.16.apk",
-    "sha256":  "65e52f7eac6b7a885a80535e4103db7e16dad10a49012b4d16b165e058edc2b2",
-    "sizeBytes":  9673299,
-    "notes":  "Xoa nguon rd.locket.top da chet; ho tro co dead de vo hieu hoa nguon"
+    "versionCode":  38,
+    "versionName":  "3.17",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.17/thtv_3.17.apk",
+    "sha256":  "89cee5c39b28497142bb9861cd6328a8a51763592e5df25be2487ec4fad20c63",
+    "sizeBytes":  9673289,
+    "notes":  "Chan link locket.top chet tu playlist M3U (video giu cho \u0027vui long tai app\u0027)"
 }
