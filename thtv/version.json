@@ -1,8 +1,8 @@
 {
-    "versionCode":  36,
-    "versionName":  "3.15",
-    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.15/thtv_3.15.apk",
-    "sha256":  "b22519c0ff5181f6cbba4150f18884fea8a963f28da295be9ff9d41e92779e2e",
-    "sizeBytes":  9674977,
-    "notes":  "Ban 3.15: watchdog 6 giay moi nguon, nguon treo khong co hinh thi failover ngay thay vi cho timeout."
+    "versionCode":  37,
+    "versionName":  "3.16",
+    "apkUrl":  "https://github.com/VuDucHienCNTT/apks_release/releases/download/thtv-v3.16/thtv_3.16.apk",
+    "sha256":  "65e52f7eac6b7a885a80535e4103db7e16dad10a49012b4d16b165e058edc2b2",
+    "sizeBytes":  9673299,
+    "notes":  "Xoa nguon rd.locket.top da chet; ho tro co dead de vo hieu hoa nguon"
 }
